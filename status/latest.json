@@ -1,6 +1,6 @@
 {
- "capture_id": "2026-12-05T0431Z",
- "generated_at": "2026-12-05T04:31:15Z",
+ "capture_id": "2026-12-05T1432Z",
+ "generated_at": "2026-12-05T14:32:13Z",
  "rerouted": [],
  "sources": {
   "ca-2026-11-03-ballots": {
@@ -168,10 +168,10 @@
    "version": null
   },
   "fl-2026-11-03-results": {
-   "consecutive_failures": 99,
+   "consecutive_failures": 100,
    "error": "1 of 1 URLs failed: https://results.elections.myflorida.com/downloadresults.asp?ElectionDate=11/3/2026&DATAMODE= 500",
    "last_ok": null,
-   "last_run": "2026-12-05T04:31:15Z",
+   "last_run": "2026-12-05T14:32:13Z",
    "result": "failed",
    "urls": {},
    "version": null
