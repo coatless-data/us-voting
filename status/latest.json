@@ -1,6 +1,6 @@
 {
- "capture_id": "2026-12-19T1423Z",
- "generated_at": "2026-12-19T14:23:25Z",
+ "capture_id": "2026-12-19T1910Z",
+ "generated_at": "2026-12-19T19:10:42Z",
  "rerouted": [],
  "sources": {
   "ca-2026-11-03-ballots": {
@@ -50,11 +50,11 @@
    "version": null
   },
   "co-2026-11-03-results": {
-   "consecutive_failures": 25,
-   "error": "https://results.enr.clarityelections.com/CO/elections.json",
-   "last_ok": "2026-11-24T02:23:31Z",
-   "last_run": "2026-12-18T19:03:44Z",
-   "result": "blocked",
+   "consecutive_failures": 0,
+   "error": null,
+   "last_ok": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T19:10:42Z",
+   "result": "ok",
    "urls": {
     "https://results.enr.clarityelections.com/CO/127407/387376/json/en/summary.json": {
      "checked": "2026-11-21T19:30:53Z",
@@ -79,43 +79,55 @@
      "etag": "\"6b04cbc4-f274\"",
      "last_modified": "Mon, 23 Nov 2026 23:27:00 GMT",
      "sha256": "28320b8a548a84a15f74866c4cd08e8e0fd5e84bc2e2928a3f5d5bfb7e1a7604"
+    },
+    "https://results.enr.clarityelections.com/CO/127407/387525/json/en/summary.json": {
+     "checked": "2026-12-19T19:10:44Z",
+     "etag": "W/\"6b10484b-3c05a\"",
+     "last_modified": "Wed, 02 Dec 2026 16:33:15 GMT",
+     "sha256": "ef97b8c7196c4499c1dd73b3df39a112d201499ca00376f7c60e856815b2cb03"
+    },
+    "https://results.enr.clarityelections.com/CO/127407/387525/reports/detailxml.zip": {
+     "checked": "2026-12-19T19:10:45Z",
+     "etag": "\"6b104841-f289\"",
+     "last_modified": "Wed, 02 Dec 2026 16:33:05 GMT",
+     "sha256": "e83f01db4bdb15279ff9fd622a483749aaddeabc7d28285a80e2944207e5d3bf"
     }
    },
-   "version": "387419"
+   "version": "387525"
   },
   "de-2026-11-03-results": {
    "consecutive_failures": 0,
    "error": null,
-   "last_ok": "2026-12-18T19:03:44Z",
-   "last_run": "2026-12-18T19:03:44Z",
+   "last_ok": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T19:10:42Z",
    "result": "ok",
    "urls": {
     "https://elections.delaware.gov/results/enr/Election_ByCountyWithWilmington_ID_GE2026.json": {
-     "checked": "2026-12-18T19:03:44Z",
+     "checked": "2026-12-19T19:10:43Z",
      "etag": "W/\"b06e-65ff0ea8a8400\"",
      "last_modified": "Tue, 10 Nov 2026 19:16:32 GMT",
      "sha256": "0cb6da959b70aa857c9aafa46f3f96b3c8174126124d8480328cd16149a43c76"
     },
     "https://elections.delaware.gov/results/enr/Election_ByElectionDistrict_ID_GE2026.json": {
-     "checked": "2026-12-18T19:03:46Z",
+     "checked": "2026-12-19T19:10:46Z",
      "etag": "W/\"3938ea-65ff0ea8a8400\"",
      "last_modified": "Tue, 10 Nov 2026 19:16:32 GMT",
      "sha256": "767ec0788141cad2ca1488f87503a3c1973771f7ce50663c4de7ce14325dab57"
     },
     "https://elections.delaware.gov/results/enr/Election_ByRepresentativeDistrict_ID_GE2026.json": {
-     "checked": "2026-12-18T19:03:45Z",
+     "checked": "2026-12-19T19:10:44Z",
      "etag": "W/\"555c0-65ff0ea6bff80\"",
      "last_modified": "Tue, 10 Nov 2026 19:16:30 GMT",
      "sha256": "e6217b22a80799bf3ba02b3b8cb84441e182fdf8a4639f5515768e04445cc577"
     },
     "https://elections.delaware.gov/results/enr/Election_StatewideResults_ID_GE2026.json": {
-     "checked": "2026-12-18T19:03:44Z",
+     "checked": "2026-12-19T19:10:43Z",
      "etag": "W/\"fdea-65ff0ea6bff80\"",
      "last_modified": "Tue, 10 Nov 2026 19:16:30 GMT",
      "sha256": "367f31e3cefd073544cf75ac51a6d1525e3c11b3fdf72218f6c635da6e9f48f0"
     },
     "https://elections.delaware.gov/results/enr/Election_VoterTurnout_ID_GE2026.json": {
-     "checked": "2026-12-18T19:03:47Z",
+     "checked": "2026-12-19T19:10:47Z",
      "etag": "W/\"1fe6-65ff0ea99c640\"",
      "last_modified": "Tue, 10 Nov 2026 19:16:33 GMT",
      "sha256": "1d21e54110178e0663584b69e1380ef5ef7d214f2701dc5517cd7ae35f0a5650"
@@ -168,10 +180,10 @@
    "version": null
   },
   "fl-2026-11-03-results": {
-   "consecutive_failures": 133,
+   "consecutive_failures": 134,
    "error": "1 of 1 URLs failed: https://results.elections.myflorida.com/downloadresults.asp?ElectionDate=11/3/2026&DATAMODE= 500",
    "last_ok": null,
-   "last_run": "2026-12-19T14:23:25Z",
+   "last_run": "2026-12-19T19:10:42Z",
    "result": "failed",
    "urls": {},
    "version": null
@@ -180,7 +192,7 @@
    "consecutive_failures": 0,
    "error": null,
    "last_ok": null,
-   "last_run": "2026-12-18T19:03:44Z",
+   "last_run": "2026-12-19T19:10:42Z",
    "result": "waiting",
    "urls": {},
    "version": null
@@ -188,31 +200,31 @@
   "hi-2026-11-03-results": {
    "consecutive_failures": 0,
    "error": null,
-   "last_ok": "2026-12-18T19:03:44Z",
-   "last_run": "2026-12-18T19:03:44Z",
+   "last_ok": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T19:10:42Z",
    "result": "ok",
    "urls": {
     "https://elections.hawaii.gov/wp-content/results/2026 General/media.txt": {
-     "checked": "2026-12-18T19:03:45Z",
+     "checked": "2026-12-19T19:10:44Z",
      "etag": null,
-     "last_modified": "Fri, 18 Dec 2026 19:03:46 GMT",
+     "last_modified": "Sat, 19 Dec 2026 19:10:45 GMT",
      "sha256": "c8cc8576e80bd32161118111e1d353460d0b58a6b0fdd34bddb6e56639ae1a5a"
     },
     "https://elections.hawaii.gov/wp-content/results/2026 General/summary.txt": {
-     "checked": "2026-12-18T19:03:46Z",
+     "checked": "2026-12-19T19:10:45Z",
      "etag": null,
-     "last_modified": "Fri, 18 Dec 2026 19:03:47 GMT",
+     "last_modified": "Sat, 19 Dec 2026 19:06:12 GMT",
      "sha256": "b262fa9df3b4d828468dbb2ad2f28f2273455af190b79cb2948073265c835db4"
     }
    },
    "version": null
   },
   "ia-2026-11-03-results": {
-   "consecutive_failures": 58,
-   "error": "https://electionresults.iowa.gov/IA/127077/current_ver.txt",
+   "consecutive_failures": 59,
+   "error": "1 of 2 URLs failed: https://electionresults.iowa.gov/IA/127077/387428/reports/detailxml.zip 404",
    "last_ok": null,
-   "last_run": "2026-12-18T19:03:44Z",
-   "result": "blocked",
+   "last_run": "2026-12-19T19:10:42Z",
+   "result": "failed",
    "urls": {
     "https://electionresults.iowa.gov/IA/127077/387368/json/en/summary.json": {
      "checked": "2026-11-21T19:30:51Z",
@@ -224,6 +236,12 @@
      "checked": "2026-11-24T02:23:31Z",
      "etag": "W/\"6b048fcc-3971d\"",
      "last_modified": "Mon, 23 Nov 2026 19:11:08 GMT",
+     "sha256": "118fc6521025dda6c6c0dcb4d664faf560d93c0396a64ebee303556cc1732a01"
+    },
+    "https://electionresults.iowa.gov/IA/127077/387428/json/en/summary.json": {
+     "checked": "2026-12-19T19:10:42Z",
+     "etag": "W/\"6b05be47-3971d\"",
+     "last_modified": "Tue, 24 Nov 2026 16:41:43 GMT",
      "sha256": "118fc6521025dda6c6c0dcb4d664faf560d93c0396a64ebee303556cc1732a01"
     }
    },
@@ -248,8 +266,8 @@
   "id-2026-11-03-results": {
    "consecutive_failures": 0,
    "error": null,
-   "last_ok": "2026-12-18T19:03:44Z",
-   "last_run": "2026-12-18T19:03:44Z",
+   "last_ok": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T19:10:42Z",
    "result": "ok",
    "urls": {
     "https://results.voteidaho.gov/cdn/results/id/export-nov2026.json": {
@@ -642,12 +660,12 @@
   "nc-2026-11-03-results": {
    "consecutive_failures": 0,
    "error": null,
-   "last_ok": "2026-12-18T19:03:44Z",
-   "last_run": "2026-12-18T19:03:44Z",
+   "last_ok": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T19:10:42Z",
    "result": "ok",
    "urls": {
     "https://dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip": {
-     "checked": "2026-12-18T19:03:44Z",
+     "checked": "2026-12-19T19:10:42Z",
      "etag": "\"ff16b0684e1d427a5f9d1137ee8d2067\"",
      "last_modified": "Mon, 30 Nov 2026 14:03:04 GMT",
      "sha256": "7a81f2d016dbf323b6fb56d589d9f4124bde0c21c0ba529110c0ac73b7f93131"
@@ -658,15 +676,15 @@
   "ne-2026-11-03-results": {
    "consecutive_failures": 0,
    "error": null,
-   "last_ok": "2026-12-18T19:03:44Z",
-   "last_run": "2026-12-18T19:03:44Z",
+   "last_ok": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T19:10:42Z",
    "result": "ok",
    "urls": {
     "https://electionresults.nebraska.gov/resultsCSV.aspx?text=All&type=All&map=CTY": {
-     "checked": "2026-12-18T19:03:45Z",
+     "checked": "2026-12-19T19:10:44Z",
      "etag": null,
      "last_modified": null,
-     "sha256": "0ef38201b4618b41976ed04f613fcc580ae1ca836935ffd52b16f041ba0cd5fd"
+     "sha256": "299b117065a4a07089ba88568a5fcd64e48c7fb65ce1408ef1726618bcb93bc0"
     }
    },
    "version": null
@@ -862,11 +880,11 @@
    "version": null
   },
   "sc-2026-11-03-results": {
-   "consecutive_failures": 25,
-   "error": "https://www.enr-scvotes.org/SC/127300/current_ver.txt",
-   "last_ok": "2026-11-24T02:23:31Z",
-   "last_run": "2026-12-18T19:03:44Z",
-   "result": "blocked",
+   "consecutive_failures": 0,
+   "error": null,
+   "last_ok": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T19:10:42Z",
+   "result": "ok",
    "urls": {
     "https://www.enr-scvotes.org/SC/127300/386661/json/en/summary.json": {
      "checked": "2026-11-21T19:30:51Z",
@@ -1062,10 +1080,10 @@
    "version": null
   },
   "tx-2026-11-03-election-day": {
-   "consecutive_failures": 5,
+   "consecutive_failures": 6,
    "error": "2 of 2 URLs failed: https://goelect.txelections.civixapps.com/api-ivis-system/api/v1/getFile?type=EVR_ELECTION 401",
    "last_ok": "2026-12-17T15:54:24Z",
-   "last_run": "2026-12-19T14:23:25Z",
+   "last_run": "2026-12-19T19:10:42Z",
    "result": "failed",
    "urls": {
     "https://goelect.txelections.civixapps.com/api-ivis-system/api/v1/getFile?type=EVR_ELECTION": {
@@ -1198,8 +1216,8 @@
   "ut-2026-11-03-results": {
    "consecutive_failures": 0,
    "error": null,
-   "last_ok": "2026-12-18T19:03:44Z",
-   "last_run": "2026-12-18T19:03:44Z",
+   "last_ok": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T19:10:42Z",
    "result": "ok",
    "urls": {
     "https://electionresults.utah.gov/cdn/results/Utah/export-General11032026.json": {
@@ -1220,8 +1238,8 @@
   "va-2026-11-03-results": {
    "consecutive_failures": 0,
    "error": null,
-   "last_ok": "2026-12-18T19:03:44Z",
-   "last_run": "2026-12-18T19:03:44Z",
+   "last_ok": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T19:10:42Z",
    "result": "ok",
    "urls": {
     "https://enr.elections.virginia.gov/cdn/results/virginia/export-2026-November-General.json": {
@@ -1242,8 +1260,8 @@
   "wa-2026-11-03-results": {
    "consecutive_failures": 0,
    "error": null,
-   "last_ok": "2026-12-18T19:03:44Z",
-   "last_run": "2026-12-18T19:03:44Z",
+   "last_ok": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T19:10:42Z",
    "result": "ok",
    "urls": {
     "https://results.votewa.gov/cdn/results/washington/export-20261103.json": {
@@ -1262,11 +1280,11 @@
    "version": "39fbc5a5-9501-4ebf-a9f6-78cf8955a985|2026-12-04T16:58:23.631935Z|2026-12-04T17:00:13.847744Z"
   },
   "wv-2026-11-03-results": {
-   "consecutive_failures": 25,
-   "error": "https://results.enr.clarityelections.com/WV/elections.json",
+   "consecutive_failures": 0,
+   "error": null,
    "last_ok": null,
-   "last_run": "2026-12-18T19:03:44Z",
-   "result": "blocked",
+   "last_run": "2026-12-19T19:10:42Z",
+   "result": "waiting",
    "urls": {},
    "version": null
   }
