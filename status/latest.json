@@ -1,6 +1,6 @@
 {
- "capture_id": "2026-12-19T1910Z",
- "generated_at": "2026-12-19T19:10:42Z",
+ "capture_id": "2026-12-19T2222Z",
+ "generated_at": "2026-12-19T22:22:02Z",
  "rerouted": [],
  "sources": {
   "ca-2026-11-03-ballots": {
@@ -180,10 +180,10 @@
    "version": null
   },
   "fl-2026-11-03-results": {
-   "consecutive_failures": 134,
+   "consecutive_failures": 135,
    "error": "1 of 1 URLs failed: https://results.elections.myflorida.com/downloadresults.asp?ElectionDate=11/3/2026&DATAMODE= 500",
    "last_ok": null,
-   "last_run": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T22:22:02Z",
    "result": "failed",
    "urls": {},
    "version": null
@@ -220,10 +220,10 @@
    "version": null
   },
   "ia-2026-11-03-results": {
-   "consecutive_failures": 59,
+   "consecutive_failures": 60,
    "error": "1 of 2 URLs failed: https://electionresults.iowa.gov/IA/127077/387428/reports/detailxml.zip 404",
    "last_ok": null,
-   "last_run": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T22:22:02Z",
    "result": "failed",
    "urls": {
     "https://electionresults.iowa.gov/IA/127077/387368/json/en/summary.json": {
@@ -239,7 +239,7 @@
      "sha256": "118fc6521025dda6c6c0dcb4d664faf560d93c0396a64ebee303556cc1732a01"
     },
     "https://electionresults.iowa.gov/IA/127077/387428/json/en/summary.json": {
-     "checked": "2026-12-19T19:10:42Z",
+     "checked": "2026-12-19T22:22:02Z",
      "etag": "W/\"6b05be47-3971d\"",
      "last_modified": "Tue, 24 Nov 2026 16:41:43 GMT",
      "sha256": "118fc6521025dda6c6c0dcb4d664faf560d93c0396a64ebee303556cc1732a01"
@@ -1080,10 +1080,10 @@
    "version": null
   },
   "tx-2026-11-03-election-day": {
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "error": "2 of 2 URLs failed: https://goelect.txelections.civixapps.com/api-ivis-system/api/v1/getFile?type=EVR_ELECTION 401",
    "last_ok": "2026-12-17T15:54:24Z",
-   "last_run": "2026-12-19T19:10:42Z",
+   "last_run": "2026-12-19T22:22:02Z",
    "result": "failed",
    "urls": {
     "https://goelect.txelections.civixapps.com/api-ivis-system/api/v1/getFile?type=EVR_ELECTION": {
