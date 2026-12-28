@@ -1,6 +1,6 @@
 {
- "capture_id": "2026-12-27T2259Z",
- "generated_at": "2026-12-27T22:59:37Z",
+ "capture_id": "2026-12-28T0258Z",
+ "generated_at": "2026-12-28T02:58:27Z",
  "rerouted": [],
  "sources": {
   "ca-2026-11-03-ballots": {
@@ -180,10 +180,10 @@
    "version": null
   },
   "fl-2026-11-03-results": {
-   "consecutive_failures": 167,
+   "consecutive_failures": 168,
    "error": "1 of 1 URLs failed: https://results.elections.myflorida.com/downloadresults.asp?ElectionDate=11/3/2026&DATAMODE= 500",
    "last_ok": null,
-   "last_run": "2026-12-27T22:59:37Z",
+   "last_run": "2026-12-28T02:58:27Z",
    "result": "failed",
    "urls": {},
    "version": null
@@ -1080,10 +1080,10 @@
    "version": null
   },
   "tx-2026-11-03-election-day": {
-   "consecutive_failures": 39,
+   "consecutive_failures": 40,
    "error": "2 of 2 URLs failed: https://goelect.txelections.civixapps.com/api-ivis-system/api/v1/getFile?type=EVR_ELECTION 401",
    "last_ok": "2026-12-17T15:54:24Z",
-   "last_run": "2026-12-27T22:59:37Z",
+   "last_run": "2026-12-28T02:58:27Z",
    "result": "failed",
    "urls": {
     "https://goelect.txelections.civixapps.com/api-ivis-system/api/v1/getFile?type=EVR_ELECTION": {
